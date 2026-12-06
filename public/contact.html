@@ -46,6 +46,14 @@
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
 
+          <div class="contact-hp" aria-hidden="true">
+            <label for="calico_hp">Leave this field blank</label>
+            <input type="text" id="calico_hp" name="calico_hp" tabindex="-1" autocomplete="off" value="">
+          </div>
+
+          <input type="hidden" id="loadedAt" name="loadedAt" value="__CONTACT_LOADED_AT__">
+          <input type="hidden" id="formToken" name="formToken" value="__CONTACT_FORM_TOKEN__">
+
           <button class="btn" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>

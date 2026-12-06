@@ -662,6 +662,33 @@ img {
   resize: vertical;
 }
 
+/* Off-screen honeypot. More specific than `.contact-form input` and
+   `label`, which would otherwise lay this control out as a normal row. */
+.contact-form .contact-hp {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.contact-form .contact-hp label,
+.contact-form .contact-hp input {
+  display: block;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+}
+
 .form-status {
   margin-top: 16px;
   font-weight: 700;
